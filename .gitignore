@@ -1,0 +1,27 @@
+# Basics
+.DS_Store
+.vscode/
+.idea/
+
+# Node.js / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ASP.NET Core / Backend
+bin/
+obj/
+.vs/
+*.user
+*.pdb
+*.cache
+project.lock.json
+*.dll.config
+
+# Secrets
+appsettings.Development.json
+appsettings.local.json
